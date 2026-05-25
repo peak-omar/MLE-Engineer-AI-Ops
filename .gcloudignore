@@ -1,0 +1,37 @@
+# Files NOT uploaded to Google Cloud (Cloud Build source)
+# Syntax matches .gitignore
+
+.gcloudignore
+.git
+.gitignore
+
+# Python
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+
+# Tooling
+.pytest_cache
+.coverage
+.coveragerc
+reports
+
+# Local dev / IDE
+.idea
+.vscode
+
+# Tests, docs, CI (not needed in the container image)
+tests
+docs
+workflows
+.github
+
+# Pre-trained model — will be rebuilt inside the container
+model.pkl
+
+# Misc
+*.md
+Makefile

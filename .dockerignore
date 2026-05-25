@@ -1,0 +1,17 @@
+.venv
+.git
+.github
+.idea
+.vscode
+__pycache__
+*.pyc
+*.pyo
+reports
+tests
+docs
+.coveragerc
+.pytest_cache
+model.pkl
+*.md
+Makefile
+workflows
